@@ -1,6 +1,6 @@
 # How to build Terminal Kingdom
 ## All OS
-## Install Swift
+### Install Swift
 Follow instructions from the [Swift website](https://www.swift.org/download) to install.
 
 ## Linux
